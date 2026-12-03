@@ -211,3 +211,26 @@ for i in range(2, 7):
 #range function also allows specifying a start, stop, and step value
 for i in range(2, 10, 2):
     print(i)
+
+#isdigit()
+#The isdigit() method checks if all the characters in a string are digits (0-9).
+num_str = "12345"
+if num_str.isdigit():
+    print("The string contains only digits.")
+
+#While True:
+# It keeps looping until a break statement is encountered. 
+# It is often used for creating infinite loops that can be exited based on certain conditions.
+
+#Indented block of code:
+#a block of code that is indented (usually by four spaces or a tab) to 
+# indicate that it belongs to a specific control structure, such as a loop or a function or an if statement. 
+# Indentation is crucial in Python as it defines the scope of loops, functions, and conditionals.
+
+#continue keyword
+#The continue statement is used to skip the rest of the code inside a loop for the current
+# iteration and move on to the next iteration of the loop.
+
+#break keyword
+#The break statement is used to exit a loop prematurely,
+# regardless of whether the loop condition is still true. It immediately terminates the loop and transfers

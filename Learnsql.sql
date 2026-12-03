@@ -77,3 +77,38 @@ SUBSTRING(string, start_position, length)
 CHARINDEX is a function that returns the position of the last occurrence 
 of a specified substring within a string.
 CHARINDEX(substring, string)
+
+PARSENAME is a function that returns a part of an object name, 
+such as a table or column name, from a four-part name.
+PARSENAME only looks for periods (.) as separators between 
+the parts of the object name.
+PARSENAME(object_name, part_number)
+
+-- Example:
+SELECT PARSENAME('database.schema.table.column', 1) AS column_name;
+SELECT PARSENAME('database.schema.table.column', 2) AS table_name;
+SELECT PARSENAME('database.schema.table.column', 3) AS schema_name;
+SELECT PARSENAME('database.schema.table.column', 4) AS database_name;
+
+REPLACE is a function that replaces occurrences of a specified substring 
+with a new substring within a string.
+REPLACE(string, old_substring, new_substring)
+
+The CASE expression is used to define different results 
+based on specified conditions in an SQL statement.
+
+```sql
+SELECT employee_id,
+       name,
+       CASE
+           WHEN salary < 50000 THEN 'Junior'
+           WHEN salary >= 50000 AND salary < 75000 THEN 'Mid-Level'
+           ELSE 'Senior'
+       END AS seniority
+FROM employees;
+```
+
+ROW_NUMBER is a function that assigns a 
+unique sequential integer to rows within a 
+partition of a result set, starting at 1 for the first row in each partition.
+ROW_NUMBER() OVER (PARTITION BY partition_column ORDER BY order_column)
